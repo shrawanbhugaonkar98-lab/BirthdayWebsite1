@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Dearest Friend ❤️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@700,500,400&f[]=playfair-display@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="aurora-background"></div>
+    <div id="canvas-container" style="position: fixed; top: 0; left: 0; z-index: 1;"></div>
+
+    <div id="app">
+        <div class="fixed top-5 left-1/2 -translate-x-1/2 w-4/5 max-w-sm h-1.5 bg-white/10 rounded-full z-20 backdrop-blur-sm">
+            <div id="progress-bar" class="h-full w-0 rounded-full"></div>
+        </div>
+
+        <main id="step-container">
+            <div id="step1" class="step max-w-lg text-center">
+                <div class="anim-child text-7xl mb-6 heart-beat">❤️</div>
+                <h1 class="anim-child text-4xl md:text-5xl font-bold text-gradient mb-4">Hello, My Friend.</h1>
+                <p class="anim-child text-gray-300 mb-8 text-lg">Every beat of my heart whispers your name. On this special day, I wanted to create a small piece of magic just for you.</p>
+                <button id="start-btn" class="anim-child btn text-white">Unwrap My Feelings</button>
+            </div>
+
+            <div id="step2" class="step max-w-xl text-center">
+                <div class="anim-child text-7xl mb-4">✨</div>
+                <h2 class="anim-child text-4xl md:text-5xl font-bold text-gradient mb-4">To My Wonderful Friend, Happy Birthday!</h2>
+                <p class="anim-child text-gray-300 mb-8 text-lg">Your presence illuminates my world. Another year older, another year more beautiful, inside and out. I cherish you deeply.</p>
+                <button id="next-btn-2" class="anim-child btn text-white">Discover More...</button>
+            </div>
+
+            <div id="step3" class="step max-w-4xl text-center">
+                <h2 class="anim-child text-4xl md:text-5xl font-bold text-gradient mb-8">Countless Reasons Why I Adore You</h2>
+                <div class="bento-grid">
+                    <div class="anim-child bento-item bento-item-1 p-6 rounded-xl">
+                        <h3 class="text-2xl font-bold text-pink-300 mb-2">💖 Your Infectious Laughter</h3>
+                        <p class="text-gray-300">It's the most beautiful sound, a melody that brightens even the darkest days.</p>
+                    </div>
+                    <div class="anim-child bento-item p-6 rounded-xl">
+                        <h3 class="text-2xl font-bold text-pink-300 mb-2">🧠 Your Brilliant Mind</h3>
+                        <p class="text-gray-300">Intelligent, curious, and always surprising me with your insights.</p>
+                    </div>
+                    <div class="anim-child bento-item bento-item-3 p-6 rounded-xl">
+                        <h3 class="text-2xl font-bold text-pink-300 mb-2">🌸 Your Gentle Soul</h3>
+                        <p class="text-gray-300">The kindness and empathy you extend to everyone around you is truly inspiring.</p>
+                    </div>
+                </div>
+                <button id="next-btn-3" class="anim-child btn text-white mt-8">Remember Our Journey?</button>
+            </div>
+
+            <div id="step4" class="step max-w-lg text-center">
+                <h2 class="anim-child text-4xl md:text-5xl font-bold text-gradient mb-6">A Snapshot of Our Story...</h2>
+                <div id="polaroid" class="anim-child mb-6">
+                    <div id="polaroid-inner" class="rounded-lg shadow-2xl">
+                        <img src="friend.jpg" alt="A special memory" class="w-full h-72 object-cover rounded-md">
+                        <p class="text-center font-semibold mt-4 text-xl italic">"Us" – my favorite chapter.</p>
+                    </div>
+                </div>
+                <p class="anim-child text-gray-300 mb-8 text-lg">Every shared glance, every soft touch, every adventure with you becomes a cherished masterpiece in my heart.</p>
+                <button id="next-btn-4" class="anim-child btn text-white">One Final Thought...</button>
+            </div>
+
+            <div id="step5" class="step max-w-lg text-center">
+                <div class="anim-child text-7xl mb-4">💖</div>
+                <h2 class="anim-child text-4xl md:text-5xl font-bold text-gradient mb-4">My Deepest Wish For You</h2>
+                <p class="anim-child text-gray-300 mb-8 text-lg">May this year be filled with boundless joy, new discoveries, and the realization of every dream your beautiful heart holds. You deserve it all.</p>
+                <div class="h-28 flex items-center justify-center">
+                    <p id="final-wish" class="final-wish-text font-bold mt-6">Happy Birthday, My Sweetest Friend! ❤️</p>
+                </div>
+                <button id="confetti-btn" class="anim-child btn text-white mt-4">Let's Celebrate!</button>
+                <footer class="anim-child mt-2 text-gray-500 text-sm">Crafted with endless love and a little bit of code, just for you.</footer>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
